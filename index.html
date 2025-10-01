@@ -9,7 +9,7 @@
             margin: 0;
             padding: 0;
             background: linear-gradient(135deg, #ffcccc, #ffe6e6);
-            font-family: 'Arial', sans-serif;
+            font-family: 'Cursive', Arial, sans-serif;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -23,38 +23,38 @@
             color: #d63384;
             font-size: 40px;
             margin-bottom: 20px;
-            animation: fadeIn 2s ease-in-out;
+            animation: fadeIn 2s ease-in-out forwards;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
         }
 
         p {
-            color: #333;
-            font-size: 20px;
+            color: #ff4da6;
+            font-size: 22px;
+            font-weight: bold;
             margin: 10px 0;
             opacity: 0;
             animation: fadeIn 2s forwards;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+            letter-spacing: 1px;
+            line-height: 1.6;
+            font-style: italic;
         }
 
-        /* animações para frases */
-        p:nth-child(2) {
+        .delay1 {
             animation-delay: 2s;
         }
 
-        p:nth-child(3) {
+        .delay2 {
             animation-delay: 5s;
         }
 
-        p:nth-child(4) {
+        .delay3 {
             animation-delay: 8s;
         }
 
-        p:nth-child(5) {
+        .delay4 {
             animation-delay: 11s;
         }
-
-        p:nth-child(6) {
-            animation-delay: 13s;
-        }
-
 
         /* botão */
         button {
@@ -68,7 +68,7 @@
             cursor: pointer;
             opacity: 0;
             animation: fadeIn 2s forwards;
-            animation-delay: 16s;
+            animation-delay: 14s;
             transition: transform 0.2s;
         }
 
@@ -85,7 +85,6 @@
             animation: pulse 1s infinite;
         }
 
-        /* animações */
         @keyframes pulse {
             0% {
                 transform: scale(1);
@@ -103,10 +102,12 @@
         @keyframes fadeIn {
             from {
                 opacity: 0;
+                transform: translateY(20px);
             }
 
             to {
                 opacity: 1;
+                transform: translateY(0);
             }
         }
 
@@ -135,17 +136,16 @@
 
 <body>
     <h1>MANU💌</h1>
-    <p>"FELIZ ANO NOVO!!"</p>
-    <p>Isso te lembra algo?</p>
-    <p>"FELIZ ANO NOVO, VIVA A BIOTEC!"</p>
-    <p>Agora acho que tu lembrou....nossa primeira interação depois de mil likes nos stories</p>
+    <p class="delay1">"FELIZ ANO NOVO!!"</p>
+    <p class="delay2">Isso te lembra algo?</p>
+    <p class="delay3">"FELIZ ANO NOVO, VIVA A BIOTEC!"</p>
+    <p class="delay4">Agora acho que tu lembrou....nossa primeira interação depois de mil likes nos stories</p>
 
     <div class="heart">❤️</div>
 
     <button onclick="window.location.href='fotos.html'">CLICA AQUI💕</button>
 
     <script>
-
         // gerar corações flutuando
         function createHeart() {
             const heart = document.createElement("div");
