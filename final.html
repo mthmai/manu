@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Para Manu 💖</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ffe6e6, #ffd6e0);
+            font-family: 'Cursive', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            min-height: 100vh;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 40px;
+            margin-bottom: 20px;
+            animation: fadeIn 2s ease-in-out forwards;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        p {
+            color: #ff4da6;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 10px 0;
+            opacity: 0;
+            animation: fadeIn 2s forwards;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+            letter-spacing: 1px;
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        p:nth-child(2) {
+            animation-delay: 2s;
+        }
+
+        p:nth-child(3) {
+            animation-delay: 7s;
+        }
+
+        p:nth-child(4) {
+            animation-delay: 11s;
+        }
+
+        .image-container {
+            position: relative;
+            width: 80%;
+            max-width: 500px;
+            height: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            margin-top: 20px;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            animation: fadeIn 2s ease forwards;
+            animation-delay: 10s;
+        }
+
+        .caption {
+            color: white;
+            font-size: 22px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+            margin-top: 15px;
+            opacity: 0;
+            animation: fadeIn 2s forwards;
+            animation-delay: 12s;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Para Manu 💌</h1>
+    <p>Olha para essa foto 💌</p>
+    <p>Me diz se não somos PERFEITOS JUNTOS 💌</p>
+    <p>Agora olha pra mim!</p>
+
+    <div class="image-container">
+        <img src="fotos/foto_13.jpg" alt="Nossa foto especial">
+        <div class="caption">Esse momento é nosso 💖</div>
+    </div>
+</body>
+
+</html>

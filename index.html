@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Quer namorar comigo?</title>
+    <title>Para Manu</title>
     <style>
         body {
             margin: 0;
@@ -40,12 +40,21 @@
         }
 
         p:nth-child(3) {
-            animation-delay: 4s;
+            animation-delay: 5s;
         }
 
         p:nth-child(4) {
-            animation-delay: 6s;
+            animation-delay: 8s;
         }
+
+        p:nth-child(5) {
+            animation-delay: 11s;
+        }
+
+        p:nth-child(6) {
+            animation-delay: 13s;
+        }
+
 
         /* botão */
         button {
@@ -59,7 +68,7 @@
             cursor: pointer;
             opacity: 0;
             animation: fadeIn 2s forwards;
-            animation-delay: 8s;
+            animation-delay: 16s;
             transition: transform 0.2s;
         }
 
@@ -125,19 +134,17 @@
 </head>
 
 <body>
-    <h1>Tenho uma pergunta pra você... 💌</h1>
-    <p>Desde que te conheci, tudo ficou mais especial...</p>
-    <p>Seus sorrisos me fazem mais feliz a cada dia...</p>
-    <p>E eu não consigo imaginar minha vida sem você...</p>
+    <h1>MANU💌</h1>
+    <p>"FELIZ ANO NOVO!!"</p>
+    <p>Isso te lembra algo?</p>
+    <p>"FELIZ ANO NOVO, VIVA A BIOTEC!"</p>
+    <p>Agora acho que tu lembrou....nossa primeira interação depois de mil likes nos stories</p>
 
     <div class="heart">❤️</div>
 
-    <button onclick="sayYes()">Quer namorar comigo? 💕</button>
+    <button onclick="window.location.href='fotos.html'">CLICA AQUI💕</button>
 
     <script>
-        function sayYes() {
-            alert("Eu sabia que você diria SIM! 😍💍❤️");
-        }
 
         // gerar corações flutuando
         function createHeart() {
